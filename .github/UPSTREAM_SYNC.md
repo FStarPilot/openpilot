@@ -11,14 +11,14 @@
 
 The pinned nodm commit is:
 
-https://github.com/chiachunli08/openpilot/commit/f0bf8a375cabd2515bb332034749992e076acb7c
+https://github.com/chiachunli08/openpilot/commit/e50c67246e765166268ae6e562ae29c14821b53a
 
 The commit is kept reachable by the `pin-hkg-nodm-patch` branch in
 `chiachunli08/openpilot`.
 
 The patch is for the owner's development machine and disables driver monitoring.
 It is a squashed patch that also disables the comma uploader and matches the
-current `navd`/`mapsd` `process_config.py` layout shared by all managed branches.
+current `navd`/`mapsd` `process_config.py` layout and mici onboarding layout shared by all managed branches.
 The workflow applies it exactly with `git cherry-pick -x`; it does not attempt
 automatic conflict resolution. If upstream already contains the changes, Git
 drops the empty cherry-pick. Successful text application is not a driving validation.
